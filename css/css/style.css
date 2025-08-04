@@ -1,0 +1,37 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Estilos do Carrossel */
+.carousel-item {
+    height: 60vh; /* Altura do carrossel */
+    min-height: 300px;
+    background: no-repeat center center scroll;
+    background-size: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semitransparente para legendas */
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+/* Footer */
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Estilizando o QR Code */
+#qrcode img {
+    margin: auto; /* Centraliza a imagem do QR Code gerada */
+}
+
+/* --- NOVA REGRA AQUI --- */
+/* Ajusta a imagem dentro do carrossel para não distorcer */
+.carousel-item img {
+    object-fit: cover; /* Faz a imagem cobrir a área sem perder a proporção */
+    height: 100%;
+}
